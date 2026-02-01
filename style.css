@@ -1,0 +1,10 @@
+/* Just a little custom polish on top of Bootstrap */
+body.bg-light {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
